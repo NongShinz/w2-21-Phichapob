@@ -50,3 +50,4 @@ export default function Post({username, caption, image, pf
     </View>
   )
 }
+
